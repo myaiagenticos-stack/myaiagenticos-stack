@@ -141,7 +141,7 @@ Distro-agnostic where it matters, precise where it counts — Zorin OS and Arch 
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### Grim — Autonomous Linux Voice Agent
 
@@ -157,6 +157,26 @@ One project in a broader research program: a voice-controlled AI agent that oper
 **Releases:** `.deb` and AppImage builds available from the repository's [Releases](https://github.com/myaiagenticos-stack/grim/releases) page.
 
 > Grim is an experiment in one question: *how deep can an AI agent understand and operate an operating system — safely, semantically, and verifiably?*
+
+---
+
+### RouterSploit 2026 — Embedded Device Security Framework
+
+Deep 2026 upgrade of the RouterSploit Framework (Threat9, BSD-3-Clause): Python 3.11–3.13, own socket telnet client, device **fingerprint engine** (32 signatures / 27 vendors), **smart scan** with false-positive control, 11 NVD-verified CVE detection modules, JSON CLI + MCP agent layer, HTML/JSON reporting. 376 modules, CI-verified.
+
+**Repository:** [github.com/myaiagenticos-stack/routersploit-2026](https://github.com/myaiagenticos-stack/routersploit-2026) · **Release:** [v3.6.0](https://github.com/myaiagenticos-stack/routersploit-2026/releases/tag/v3.6.0)
+
+### GRIM Network — Nmap Control Layer for AI Agents
+
+Rust MCP/API control layer over your existing installed Nmap: full Nmap power for AI agents, policy-gated, zero dependencies, single binary.
+
+**Repository:** [github.com/myaiagenticos-stack/grim-network](https://github.com/myaiagenticos-stack/grim-network)
+
+### Binary Triage — Static Analysis CLI
+
+Static binary triage: ELF/PE magic, hashes, entropy, strings, imports/symbols, packer & suspicious indicators, JSON/Markdown reports.
+
+**Repository:** [github.com/myaiagenticos-stack/binary-triage](https://github.com/myaiagenticos-stack/binary-triage)
 
 ---
 
