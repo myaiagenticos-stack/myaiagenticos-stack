@@ -166,6 +166,12 @@ Deep 2026 upgrade of the RouterSploit Framework (Threat9, BSD-3-Clause): Python 
 
 **Repository:** [github.com/myaiagenticos-stack/routersploit-2026](https://github.com/myaiagenticos-stack/routersploit-2026) · **Release:** [v3.6.0](https://github.com/myaiagenticos-stack/routersploit-2026/releases/tag/v3.6.0)
 
+### GRIM OSINT Hunter — Username + Email Intelligence
+
+Username **and** email OSINT in one zero-dependency Python tool: **198 sites** across 14 categories, email MX/SPF/DMARC + disposable + Gravatar analysis, breach/paste **metadata** via the official Have I Been Pwned API (your own key), identity correlation with explained risk score, HTML/JSON/CSV reports, and an MCP server for AI agents.
+
+**Repository:** [github.com/myaiagenticos-stack/grim-osint-hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) · **Release:** [v1.0.0](https://github.com/myaiagenticos-stack/grim-osint-hunter/releases/tag/v1.0.0)
+
 ### GRIM Network — Nmap Control Layer for AI Agents
 
 Rust MCP/API control layer over your existing installed Nmap: full Nmap power for AI agents, policy-gated, zero dependencies, single binary.
