@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Pakistan](https://img.shields.io/badge/Pakistan-Independent%20Researcher-0B3D2E?style=for-the-badge&labelColor=07120D&color=16A34A)](https://github.com/MirzaCyberHub)
+[![Pakistan](https://img.shields.io/badge/Pakistan-Independent%20Researcher-0B3D2E?style=for-the-badge&labelColor=07120D&color=16A34A)](https://github.com/myaiagenticos-stack)
 [![Linux](https://img.shields.io/badge/Linux-Systems%20Engineering-0B3D2E?style=for-the-badge&logo=linux&logoColor=white&labelColor=07120D&color=16A34A)](#systems-engineering)
 [![Security](https://img.shields.io/badge/Security-Offensive%20Research-0B3D2E?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=07120D&color=16A34A)](#core-research-domains)
 [![AI Agents](https://img.shields.io/badge/AI-Agent%20Architecture-0B3D2E?style=for-the-badge&labelColor=07120D&color=16A34A)](#current-focus)
@@ -26,6 +26,23 @@
 I work at the intersection of **offensive security, Linux systems, and autonomous AI** — understanding how systems really work underneath the abstraction, how they fail, how they can be attacked, and how they can be engineered to be stronger, smarter, and more autonomous.
 
 My approach is systems-first: kernel to desktop, protocol to packet, binary to behavior, model to tool execution. No surface-level tooling. No black-box assumptions. Evidence, architecture, and verification.
+
+---
+
+
+## 🚀 Featured Projects — start here
+
+| Project | What it does | Download |
+|---|---|---|
+| 💀 [GRIM](https://github.com/myaiagenticos-stack/grim) | Voice AI agent that controls your Linux desktop | [Releases](https://github.com/myaiagenticos-stack/grim/releases/latest) |
+| 🦀 [GRIM Network](https://github.com/myaiagenticos-stack/grim-network) | Rust Nmap MCP server for AI agents | [Releases](https://github.com/myaiagenticos-stack/grim-network/releases/latest) |
+| 👤 [GRIM OSINT Hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) | Username (198 sites) + email breach OSINT | [Releases](https://github.com/myaiagenticos-stack/grim-osint-hunter/releases/latest) |
+| 📡 [RouterSploit 2026](https://github.com/myaiagenticos-stack/routersploit-2026) | Modernized embedded exploitation framework | [Releases](https://github.com/myaiagenticos-stack/routersploit-2026/releases/latest) |
+| 🔬 [Binary Triage](https://github.com/myaiagenticos-stack/binary-triage) | Static ELF/PE triage, risk score | [Releases](https://github.com/myaiagenticos-stack/binary-triage/releases/latest) |
+
+[![Followers](https://img.shields.io/github/followers/myaiagenticos-stack?label=Follow%20MirzaCyberHub&color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack)
+
+Tools: OSINT · Nmap MCP · router/IoT pentesting · malware triage · Linux voice agents
 
 ---
 
