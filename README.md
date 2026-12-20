@@ -37,6 +37,7 @@ My approach is systems-first: kernel to desktop, protocol to packet, binary to b
 | 💀 [GRIM](https://github.com/myaiagenticos-stack/grim) | Voice AI agent that controls your Linux desktop | [Releases](https://github.com/myaiagenticos-stack/grim/releases/latest) |
 | 🦀 [GRIM Network](https://github.com/myaiagenticos-stack/grim-network) | Rust Nmap MCP server for AI agents | [Releases](https://github.com/myaiagenticos-stack/grim-network/releases/latest) |
 | 👤 [GRIM OSINT Hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) | Username (198 sites) + email breach OSINT | [Releases](https://github.com/myaiagenticos-stack/grim-osint-hunter/releases/latest) |
+| 🛡 [GRIM Vault](https://github.com/myaiagenticos-stack/grim-vault) | AES-256-GCM Android secret locker — fingerprint + 8-digit PIN, 24h lockout, zero internet | [Releases](https://github.com/myaiagenticos-stack/grim-vault/releases) |
 | 📡 [RouterSploit 2026](https://github.com/myaiagenticos-stack/routersploit-2026) | Modernized embedded exploitation framework | [Releases](https://github.com/myaiagenticos-stack/routersploit-2026/releases/latest) |
 | 🔬 [Binary Triage](https://github.com/myaiagenticos-stack/binary-triage) | Static ELF/PE triage, risk score | [Releases](https://github.com/myaiagenticos-stack/binary-triage/releases/latest) |
 
