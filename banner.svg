@@ -1,223 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
-  <title id="title">Usman Mirza — Mirza Cyber Hub — Grim Voice OS Agent</title>
-  <desc id="desc">Premium dark GitHub profile banner with a violet and cyan skull emblem for Grim, a voice OS agent for Linux.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Mirza CyberHub — Engineer the Impossible">
+  <title>MIRZA CYBERHUB — Engineer the Impossible</title>
+  <desc>Offensive Security Researcher | Linux Systems Engineer | AI Agent Architect</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070812"/>
-      <stop offset="0.48" stop-color="#0b0a1d"/>
-      <stop offset="1" stop-color="#03131c"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset="0.52" stop-color="#d946ef"/>
-      <stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
-    <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.55" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#ec4899"/>
-    </linearGradient>
-    <linearGradient id="skull" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2b2752"/>
-      <stop offset="0.45" stop-color="#15142e"/>
-      <stop offset="1" stop-color="#071522"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.035"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.015"/>
-    </linearGradient>
-    <radialGradient id="violetGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="0.55" stop-color="#7c3aed" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    <radialGradient id="bgGlow" cx="22%" cy="50%" r="85%">
+      <stop offset="0%" stop-color="#062b10"/><stop offset="42%" stop-color="#021207"/>
+      <stop offset="100%" stop-color="#000000"/>
     </radialGradient>
-    <radialGradient id="cyanGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.42"/>
-      <stop offset="0.55" stop-color="#0891b2" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    <radialGradient id="skullGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#00ff41" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#a5b4fc" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.4" fill="#67e8f9" fill-opacity="0.16"/>
-    </pattern>
-    <filter id="blur28" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="28"/>
-    </filter>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="48%" stop-color="#d8ffe2"/>
+      <stop offset="100%" stop-color="#00ff41"/>
+    </linearGradient>
+    <linearGradient id="fadePanel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="38%" stop-color="#000000" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.80"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff41"/><stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%">
-      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="frame"><rect x="1" y="1" width="1278" height="478" rx="28"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.28"/>
+    </pattern>
   </defs>
 
-  <g clip-path="url(#frame)">
-    <rect width="1280" height="480" fill="url(#bg)"/>
-    <rect width="1280" height="480" fill="url(#grid)"/>
-    <circle cx="250" cy="70" r="330" fill="url(#violetGlow)"/>
-    <circle cx="1040" cy="250" r="360" fill="url(#cyanGlow)"/>
-    <circle cx="1180" cy="30" r="210" fill="#d946ef" opacity="0.10" filter="url(#blur28)"/>
-    <rect x="790" y="0" width="490" height="480" fill="url(#dots)" opacity="0.55"/>
+  <rect width="1280" height="480" fill="url(#bgGlow)"/>
+  <!-- falling code rain -->
+  <g><text font-family="monospace" font-size="16" fill="#00c933" opacity="0.11"><animate attributeName="opacity" values="0.11;0.21;0.11" dur="6.1s" begin="-3.1s" repeatCount="indefinite"/><tspan x="14" y="-35">E</tspan><tspan x="14" dy="19">{</tspan><tspan x="14" dy="19">:</tspan><tspan x="14" dy="19">#</tspan><tspan x="14" dy="19">B</tspan><tspan x="14" dy="19">\</tspan><tspan x="14" dy="19">A</tspan><tspan x="14" dy="19">E</tspan><tspan x="14" dy="19">=</tspan><tspan x="14" dy="19">$</tspan><tspan x="14" dy="19">%</tspan><tspan x="14" dy="19">{</tspan><tspan x="14" dy="19">0</tspan><tspan x="14" dy="19">%</tspan><tspan x="14" dy="19">1</tspan><tspan x="14" dy="19">]</tspan><tspan x="14" dy="19">+</tspan><tspan x="14" dy="19">0</tspan><tspan x="14" dy="19">&lt;</tspan><tspan x="14" dy="19">|</tspan><tspan x="14" dy="19">0</tspan><tspan x="14" dy="19">0</tspan><tspan x="14" dy="19">$</tspan><tspan x="14" dy="19">C</tspan><tspan x="14" dy="19">1</tspan><tspan x="14" dy="19">A</tspan><tspan x="14" dy="19">[</tspan><tspan x="14" dy="19" fill="#d8ffe2">#</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.25"><animate attributeName="opacity" values="0.25;0.47;0.25" dur="4.4s" begin="-3.4s" repeatCount="indefinite"/><tspan x="41" y="-90">B</tspan><tspan x="41" dy="19">+</tspan><tspan x="41" dy="19">$</tspan><tspan x="41" dy="19">0</tspan><tspan x="41" dy="19">0</tspan><tspan x="41" dy="19">$</tspan><tspan x="41" dy="19">D</tspan><tspan x="41" dy="19">$</tspan><tspan x="41" dy="19">&gt;</tspan><tspan x="41" dy="19">0</tspan><tspan x="41" dy="19">\</tspan><tspan x="41" dy="19">]</tspan><tspan x="41" dy="19">0</tspan><tspan x="41" dy="19">1</tspan><tspan x="41" dy="19">1</tspan><tspan x="41" dy="19">;</tspan><tspan x="41" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.12"><animate attributeName="opacity" values="0.12;0.23;0.12" dur="5.1s" begin="-1.2s" repeatCount="indefinite"/><tspan x="68" y="-107">}</tspan><tspan x="68" dy="19">{</tspan><tspan x="68" dy="19">1</tspan><tspan x="68" dy="19">F</tspan><tspan x="68" dy="19">:</tspan><tspan x="68" dy="19">*</tspan><tspan x="68" dy="19">=</tspan><tspan x="68" dy="19">1</tspan><tspan x="68" dy="19">B</tspan><tspan x="68" dy="19">E</tspan><tspan x="68" dy="19">0</tspan><tspan x="68" dy="19">1</tspan><tspan x="68" dy="19">]</tspan><tspan x="68" dy="19">0</tspan><tspan x="68" dy="19">F</tspan><tspan x="68" dy="19">0</tspan><tspan x="68" dy="19">]</tspan><tspan x="68" dy="19">]</tspan><tspan x="68" dy="19">&gt;</tspan><tspan x="68" dy="19">=</tspan><tspan x="68" dy="19" fill="#d8ffe2">E</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.07"><animate attributeName="opacity" values="0.07;0.13;0.07" dur="4.4s" begin="-4.4s" repeatCount="indefinite"/><tspan x="95" y="-86">$</tspan><tspan x="95" dy="19">A</tspan><tspan x="95" dy="19">\</tspan><tspan x="95" dy="19">0</tspan><tspan x="95" dy="19">:</tspan><tspan x="95" dy="19">0</tspan><tspan x="95" dy="19">[</tspan><tspan x="95" dy="19">&lt;</tspan><tspan x="95" dy="19">C</tspan><tspan x="95" dy="19">1</tspan><tspan x="95" dy="19">0</tspan><tspan x="95" dy="19">*</tspan><tspan x="95" dy="19">0</tspan><tspan x="95" dy="19">#</tspan><tspan x="95" dy="19">1</tspan><tspan x="95" dy="19">$</tspan><tspan x="95" dy="19">=</tspan><tspan x="95" dy="19" fill="#d8ffe2">]</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.27"><animate attributeName="opacity" values="0.27;0.50;0.27" dur="5.2s" begin="-3.9s" repeatCount="indefinite"/><tspan x="122" y="-88">$</tspan><tspan x="122" dy="19">0</tspan><tspan x="122" dy="19">}</tspan><tspan x="122" dy="19">/</tspan><tspan x="122" dy="19">F</tspan><tspan x="122" dy="19">}</tspan><tspan x="122" dy="19">=</tspan><tspan x="122" dy="19">1</tspan><tspan x="122" dy="19">|</tspan><tspan x="122" dy="19">|</tspan><tspan x="122" dy="19">1</tspan><tspan x="122" dy="19">1</tspan><tspan x="122" dy="19">F</tspan><tspan x="122" dy="19">D</tspan><tspan x="122" dy="19">$</tspan><tspan x="122" dy="19">&lt;</tspan><tspan x="122" dy="19">]</tspan><tspan x="122" dy="19">$</tspan><tspan x="122" dy="19" fill="#d8ffe2">F</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.19"><animate attributeName="opacity" values="0.19;0.36;0.19" dur="3.8s" begin="-0.2s" repeatCount="indefinite"/><tspan x="149" y="-50">:</tspan><tspan x="149" dy="19">#</tspan><tspan x="149" dy="19">C</tspan><tspan x="149" dy="19">*</tspan><tspan x="149" dy="19">;</tspan><tspan x="149" dy="19">}</tspan><tspan x="149" dy="19">E</tspan><tspan x="149" dy="19">*</tspan><tspan x="149" dy="19">:</tspan><tspan x="149" dy="19">B</tspan><tspan x="149" dy="19">%</tspan><tspan x="149" dy="19">&lt;</tspan><tspan x="149" dy="19">$</tspan><tspan x="149" dy="19">0</tspan><tspan x="149" dy="19">0</tspan><tspan x="149" dy="19">\</tspan><tspan x="149" dy="19">1</tspan><tspan x="149" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.22"><animate attributeName="opacity" values="0.22;0.42;0.22" dur="6.5s" begin="-2.0s" repeatCount="indefinite"/><tspan x="176" y="0">\</tspan><tspan x="176" dy="19">{</tspan><tspan x="176" dy="19">}</tspan><tspan x="176" dy="19">0</tspan><tspan x="176" dy="19">&gt;</tspan><tspan x="176" dy="19">C</tspan><tspan x="176" dy="19">1</tspan><tspan x="176" dy="19">1</tspan><tspan x="176" dy="19">E</tspan><tspan x="176" dy="19">]</tspan><tspan x="176" dy="19">$</tspan><tspan x="176" dy="19">1</tspan><tspan x="176" dy="19">+</tspan><tspan x="176" dy="19">&lt;</tspan><tspan x="176" dy="19">}</tspan><tspan x="176" dy="19">$</tspan><tspan x="176" dy="19">#</tspan><tspan x="176" dy="19">0</tspan><tspan x="176" dy="19">\</tspan><tspan x="176" dy="19">%</tspan><tspan x="176" dy="19" fill="#d8ffe2">&gt;</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.26"><animate attributeName="opacity" values="0.26;0.49;0.26" dur="3.5s" begin="-4.8s" repeatCount="indefinite"/><tspan x="203" y="-51">#</tspan><tspan x="203" dy="19">|</tspan><tspan x="203" dy="19">0</tspan><tspan x="203" dy="19">[</tspan><tspan x="203" dy="19">0</tspan><tspan x="203" dy="19">/</tspan><tspan x="203" dy="19">/</tspan><tspan x="203" dy="19">[</tspan><tspan x="203" dy="19">;</tspan><tspan x="203" dy="19">1</tspan><tspan x="203" dy="19">F</tspan><tspan x="203" dy="19">$</tspan><tspan x="203" dy="19">*</tspan><tspan x="203" dy="19">|</tspan><tspan x="203" dy="19">0</tspan><tspan x="203" dy="19">1</tspan><tspan x="203" dy="19">/</tspan><tspan x="203" dy="19">]</tspan><tspan x="203" dy="19">}</tspan><tspan x="203" dy="19">#</tspan><tspan x="203" dy="19">D</tspan><tspan x="203" dy="19">0</tspan><tspan x="203" dy="19">]</tspan><tspan x="203" dy="19">E</tspan><tspan x="203" dy="19">;</tspan><tspan x="203" dy="19">;</tspan><tspan x="203" dy="19" fill="#d8ffe2">:</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.11"><animate attributeName="opacity" values="0.11;0.21;0.11" dur="5.1s" begin="-1.5s" repeatCount="indefinite"/><tspan x="230" y="-82">+</tspan><tspan x="230" dy="19">1</tspan><tspan x="230" dy="19">=</tspan><tspan x="230" dy="19">#</tspan><tspan x="230" dy="19">A</tspan><tspan x="230" dy="19">}</tspan><tspan x="230" dy="19">{</tspan><tspan x="230" dy="19">F</tspan><tspan x="230" dy="19">B</tspan><tspan x="230" dy="19">E</tspan><tspan x="230" dy="19">*</tspan><tspan x="230" dy="19">&gt;</tspan><tspan x="230" dy="19">#</tspan><tspan x="230" dy="19">=</tspan><tspan x="230" dy="19">1</tspan><tspan x="230" dy="19">1</tspan><tspan x="230" dy="19">/</tspan><tspan x="230" dy="19">&gt;</tspan><tspan x="230" dy="19">}</tspan><tspan x="230" dy="19">&lt;</tspan><tspan x="230" dy="19">1</tspan><tspan x="230" dy="19">&gt;</tspan><tspan x="230" dy="19">1</tspan><tspan x="230" dy="19">:</tspan><tspan x="230" dy="19" fill="#d8ffe2">&gt;</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.17"><animate attributeName="opacity" values="0.17;0.32;0.17" dur="3.0s" begin="-4.4s" repeatCount="indefinite"/><tspan x="257" y="6">+</tspan><tspan x="257" dy="19">#</tspan><tspan x="257" dy="19">+</tspan><tspan x="257" dy="19">#</tspan><tspan x="257" dy="19">\</tspan><tspan x="257" dy="19">0</tspan><tspan x="257" dy="19">%</tspan><tspan x="257" dy="19">%</tspan><tspan x="257" dy="19">[</tspan><tspan x="257" dy="19">0</tspan><tspan x="257" dy="19">F</tspan><tspan x="257" dy="19">*</tspan><tspan x="257" dy="19">&gt;</tspan><tspan x="257" dy="19">C</tspan><tspan x="257" dy="19">;</tspan><tspan x="257" dy="19">D</tspan><tspan x="257" dy="19">{</tspan><tspan x="257" dy="19">1</tspan><tspan x="257" dy="19">F</tspan><tspan x="257" dy="19">=</tspan><tspan x="257" dy="19">0</tspan><tspan x="257" dy="19">1</tspan><tspan x="257" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.06"><animate attributeName="opacity" values="0.06;0.11;0.06" dur="2.9s" begin="-0.9s" repeatCount="indefinite"/><tspan x="284" y="-82">+</tspan><tspan x="284" dy="19">=</tspan><tspan x="284" dy="19">A</tspan><tspan x="284" dy="19">}</tspan><tspan x="284" dy="19">0</tspan><tspan x="284" dy="19">\</tspan><tspan x="284" dy="19">%</tspan><tspan x="284" dy="19">/</tspan><tspan x="284" dy="19">$</tspan><tspan x="284" dy="19">1</tspan><tspan x="284" dy="19">E</tspan><tspan x="284" dy="19">$</tspan><tspan x="284" dy="19">1</tspan><tspan x="284" dy="19">1</tspan><tspan x="284" dy="19">/</tspan><tspan x="284" dy="19">C</tspan><tspan x="284" dy="19">{</tspan><tspan x="284" dy="19">/</tspan><tspan x="284" dy="19">#</tspan><tspan x="284" dy="19">1</tspan><tspan x="284" dy="19">&gt;</tspan><tspan x="284" dy="19">0</tspan><tspan x="284" dy="19">{</tspan><tspan x="284" dy="19">\</tspan><tspan x="284" dy="19">$</tspan><tspan x="284" dy="19">1</tspan><tspan x="284" dy="19">0</tspan><tspan x="284" dy="19" fill="#d8ffe2">D</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.24"><animate attributeName="opacity" values="0.24;0.46;0.24" dur="2.9s" begin="-0.3s" repeatCount="indefinite"/><tspan x="311" y="-98">B</tspan><tspan x="311" dy="19">1</tspan><tspan x="311" dy="19">B</tspan><tspan x="311" dy="19">E</tspan><tspan x="311" dy="19">*</tspan><tspan x="311" dy="19">0</tspan><tspan x="311" dy="19">\</tspan><tspan x="311" dy="19">+</tspan><tspan x="311" dy="19">:</tspan><tspan x="311" dy="19">C</tspan><tspan x="311" dy="19">]</tspan><tspan x="311" dy="19">&lt;</tspan><tspan x="311" dy="19">%</tspan><tspan x="311" dy="19">#</tspan><tspan x="311" dy="19">D</tspan><tspan x="311" dy="19">/</tspan><tspan x="311" dy="19">*</tspan><tspan x="311" dy="19">1</tspan><tspan x="311" dy="19">0</tspan><tspan x="311" dy="19">0</tspan><tspan x="311" dy="19">D</tspan><tspan x="311" dy="19">E</tspan><tspan x="311" dy="19">D</tspan><tspan x="311" dy="19">1</tspan><tspan x="311" dy="19">=</tspan><tspan x="311" dy="19">&lt;</tspan><tspan x="311" dy="19">1</tspan><tspan x="311" dy="19">A</tspan><tspan x="311" dy="19">1</tspan><tspan x="311" dy="19">;</tspan><tspan x="311" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.13"><animate attributeName="opacity" values="0.13;0.25;0.13" dur="4.0s" begin="-1.4s" repeatCount="indefinite"/><tspan x="338" y="-40">0</tspan><tspan x="338" dy="19">0</tspan><tspan x="338" dy="19">1</tspan><tspan x="338" dy="19">:</tspan><tspan x="338" dy="19">F</tspan><tspan x="338" dy="19">+</tspan><tspan x="338" dy="19">:</tspan><tspan x="338" dy="19">+</tspan><tspan x="338" dy="19">#</tspan><tspan x="338" dy="19">1</tspan><tspan x="338" dy="19">:</tspan><tspan x="338" dy="19">0</tspan><tspan x="338" dy="19">;</tspan><tspan x="338" dy="19">0</tspan><tspan x="338" dy="19">|</tspan><tspan x="338" dy="19" fill="#d8ffe2">$</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.29"><animate attributeName="opacity" values="0.29;0.50;0.29" dur="5.7s" begin="-0.3s" repeatCount="indefinite"/><tspan x="365" y="-32">%</tspan><tspan x="365" dy="19">:</tspan><tspan x="365" dy="19">E</tspan><tspan x="365" dy="19">&gt;</tspan><tspan x="365" dy="19">]</tspan><tspan x="365" dy="19">A</tspan><tspan x="365" dy="19">]</tspan><tspan x="365" dy="19">]</tspan><tspan x="365" dy="19">}</tspan><tspan x="365" dy="19">\</tspan><tspan x="365" dy="19">#</tspan><tspan x="365" dy="19">A</tspan><tspan x="365" dy="19">{</tspan><tspan x="365" dy="19">#</tspan><tspan x="365" dy="19">1</tspan><tspan x="365" dy="19">:</tspan><tspan x="365" dy="19">|</tspan><tspan x="365" dy="19">1</tspan><tspan x="365" dy="19">*</tspan><tspan x="365" dy="19">+</tspan><tspan x="365" dy="19">0</tspan><tspan x="365" dy="19">%</tspan><tspan x="365" dy="19">A</tspan><tspan x="365" dy="19" fill="#d8ffe2">/</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.12"><animate attributeName="opacity" values="0.12;0.23;0.12" dur="3.8s" begin="-2.1s" repeatCount="indefinite"/><tspan x="392" y="-48">0</tspan><tspan x="392" dy="19">0</tspan><tspan x="392" dy="19">=</tspan><tspan x="392" dy="19">A</tspan><tspan x="392" dy="19">{</tspan><tspan x="392" dy="19">B</tspan><tspan x="392" dy="19">0</tspan><tspan x="392" dy="19">E</tspan><tspan x="392" dy="19">:</tspan><tspan x="392" dy="19">\</tspan><tspan x="392" dy="19">\</tspan><tspan x="392" dy="19">%</tspan><tspan x="392" dy="19">$</tspan><tspan x="392" dy="19">0</tspan><tspan x="392" dy="19">D</tspan><tspan x="392" dy="19">[</tspan><tspan x="392" dy="19">|</tspan><tspan x="392" dy="19">1</tspan><tspan x="392" dy="19">D</tspan><tspan x="392" dy="19">;</tspan><tspan x="392" dy="19">*</tspan><tspan x="392" dy="19">F</tspan><tspan x="392" dy="19">}</tspan><tspan x="392" dy="19">|</tspan><tspan x="392" dy="19">]</tspan><tspan x="392" dy="19" fill="#d8ffe2">&lt;</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.26"><animate attributeName="opacity" values="0.26;0.49;0.26" dur="3.9s" begin="-0.4s" repeatCount="indefinite"/><tspan x="419" y="-111">D</tspan><tspan x="419" dy="19">0</tspan><tspan x="419" dy="19">1</tspan><tspan x="419" dy="19">&gt;</tspan><tspan x="419" dy="19">F</tspan><tspan x="419" dy="19">#</tspan><tspan x="419" dy="19">0</tspan><tspan x="419" dy="19">/</tspan><tspan x="419" dy="19">{</tspan><tspan x="419" dy="19">\</tspan><tspan x="419" dy="19">|</tspan><tspan x="419" dy="19">&gt;</tspan><tspan x="419" dy="19">=</tspan><tspan x="419" dy="19">*</tspan><tspan x="419" dy="19">}</tspan><tspan x="419" dy="19">1</tspan><tspan x="419" dy="19">=</tspan><tspan x="419" dy="19">$</tspan><tspan x="419" dy="19">1</tspan><tspan x="419" dy="19">[</tspan><tspan x="419" dy="19">E</tspan><tspan x="419" dy="19">&lt;</tspan><tspan x="419" dy="19" fill="#d8ffe2">]</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.07"><animate attributeName="opacity" values="0.07;0.13;0.07" dur="4.5s" begin="-2.7s" repeatCount="indefinite"/><tspan x="446" y="-116">F</tspan><tspan x="446" dy="19">E</tspan><tspan x="446" dy="19">A</tspan><tspan x="446" dy="19">:</tspan><tspan x="446" dy="19">1</tspan><tspan x="446" dy="19">0</tspan><tspan x="446" dy="19">}</tspan><tspan x="446" dy="19">*</tspan><tspan x="446" dy="19">}</tspan><tspan x="446" dy="19">[</tspan><tspan x="446" dy="19">0</tspan><tspan x="446" dy="19">;</tspan><tspan x="446" dy="19">;</tspan><tspan x="446" dy="19">+</tspan><tspan x="446" dy="19">:</tspan><tspan x="446" dy="19">*</tspan><tspan x="446" dy="19">=</tspan><tspan x="446" dy="19" fill="#d8ffe2">|</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.17"><animate attributeName="opacity" values="0.17;0.32;0.17" dur="5.5s" begin="-4.1s" repeatCount="indefinite"/><tspan x="473" y="-30">{</tspan><tspan x="473" dy="19">;</tspan><tspan x="473" dy="19">0</tspan><tspan x="473" dy="19">:</tspan><tspan x="473" dy="19">+</tspan><tspan x="473" dy="19">/</tspan><tspan x="473" dy="19">#</tspan><tspan x="473" dy="19">/</tspan><tspan x="473" dy="19">1</tspan><tspan x="473" dy="19">]</tspan><tspan x="473" dy="19">#</tspan><tspan x="473" dy="19">B</tspan><tspan x="473" dy="19">0</tspan><tspan x="473" dy="19">1</tspan><tspan x="473" dy="19">|</tspan><tspan x="473" dy="19">[</tspan><tspan x="473" dy="19">A</tspan><tspan x="473" dy="19">*</tspan><tspan x="473" dy="19">A</tspan><tspan x="473" dy="19">&gt;</tspan><tspan x="473" dy="19">&gt;</tspan><tspan x="473" dy="19">$</tspan><tspan x="473" dy="19">0</tspan><tspan x="473" dy="19">1</tspan><tspan x="473" dy="19">/</tspan><tspan x="473" dy="19">1</tspan><tspan x="473" dy="19">1</tspan><tspan x="473" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.25"><animate attributeName="opacity" values="0.25;0.47;0.25" dur="6.3s" begin="-2.8s" repeatCount="indefinite"/><tspan x="500" y="-98">C</tspan><tspan x="500" dy="19">*</tspan><tspan x="500" dy="19">1</tspan><tspan x="500" dy="19">|</tspan><tspan x="500" dy="19">=</tspan><tspan x="500" dy="19">1</tspan><tspan x="500" dy="19">0</tspan><tspan x="500" dy="19">A</tspan><tspan x="500" dy="19">0</tspan><tspan x="500" dy="19">1</tspan><tspan x="500" dy="19">D</tspan><tspan x="500" dy="19">{</tspan><tspan x="500" dy="19">0</tspan><tspan x="500" dy="19">*</tspan><tspan x="500" dy="19">&gt;</tspan><tspan x="500" dy="19">0</tspan><tspan x="500" dy="19">0</tspan><tspan x="500" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.21"><animate attributeName="opacity" values="0.21;0.40;0.21" dur="3.5s" begin="-1.3s" repeatCount="indefinite"/><tspan x="527" y="-30">A</tspan><tspan x="527" dy="19">D</tspan><tspan x="527" dy="19">1</tspan><tspan x="527" dy="19">|</tspan><tspan x="527" dy="19">0</tspan><tspan x="527" dy="19">0</tspan><tspan x="527" dy="19">:</tspan><tspan x="527" dy="19">B</tspan><tspan x="527" dy="19">0</tspan><tspan x="527" dy="19">|</tspan><tspan x="527" dy="19">1</tspan><tspan x="527" dy="19">$</tspan><tspan x="527" dy="19">0</tspan><tspan x="527" dy="19">1</tspan><tspan x="527" dy="19">#</tspan><tspan x="527" dy="19">&lt;</tspan><tspan x="527" dy="19">1</tspan><tspan x="527" dy="19">\</tspan><tspan x="527" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.07"><animate attributeName="opacity" values="0.07;0.13;0.07" dur="4.6s" begin="-2.4s" repeatCount="indefinite"/><tspan x="554" y="-46">&lt;</tspan><tspan x="554" dy="19">&gt;</tspan><tspan x="554" dy="19">;</tspan><tspan x="554" dy="19">D</tspan><tspan x="554" dy="19">*</tspan><tspan x="554" dy="19">E</tspan><tspan x="554" dy="19">}</tspan><tspan x="554" dy="19">%</tspan><tspan x="554" dy="19">B</tspan><tspan x="554" dy="19">0</tspan><tspan x="554" dy="19">|</tspan><tspan x="554" dy="19">1</tspan><tspan x="554" dy="19">0</tspan><tspan x="554" dy="19">&lt;</tspan><tspan x="554" dy="19">0</tspan><tspan x="554" dy="19">B</tspan><tspan x="554" dy="19">F</tspan><tspan x="554" dy="19">&gt;</tspan><tspan x="554" dy="19">&lt;</tspan><tspan x="554" dy="19">=</tspan><tspan x="554" dy="19">0</tspan><tspan x="554" dy="19" fill="#d8ffe2">|</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.07"><animate attributeName="opacity" values="0.07;0.13;0.07" dur="3.2s" begin="-2.3s" repeatCount="indefinite"/><tspan x="581" y="-61">B</tspan><tspan x="581" dy="19">B</tspan><tspan x="581" dy="19">A</tspan><tspan x="581" dy="19">=</tspan><tspan x="581" dy="19">1</tspan><tspan x="581" dy="19">C</tspan><tspan x="581" dy="19">0</tspan><tspan x="581" dy="19">|</tspan><tspan x="581" dy="19">0</tspan><tspan x="581" dy="19">/</tspan><tspan x="581" dy="19">[</tspan><tspan x="581" dy="19">:</tspan><tspan x="581" dy="19">}</tspan><tspan x="581" dy="19">/</tspan><tspan x="581" dy="19">&lt;</tspan><tspan x="581" dy="19">$</tspan><tspan x="581" dy="19">=</tspan><tspan x="581" dy="19">]</tspan><tspan x="581" dy="19">$</tspan><tspan x="581" dy="19">{</tspan><tspan x="581" dy="19">F</tspan><tspan x="581" dy="19">;</tspan><tspan x="581" dy="19">0</tspan><tspan x="581" dy="19">}</tspan><tspan x="581" dy="19">#</tspan><tspan x="581" dy="19" fill="#d8ffe2">/</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.16"><animate attributeName="opacity" values="0.16;0.30;0.16" dur="5.2s" begin="-4.5s" repeatCount="indefinite"/><tspan x="608" y="36">\</tspan><tspan x="608" dy="19">|</tspan><tspan x="608" dy="19">1</tspan><tspan x="608" dy="19">0</tspan><tspan x="608" dy="19">%</tspan><tspan x="608" dy="19">&lt;</tspan><tspan x="608" dy="19">}</tspan><tspan x="608" dy="19">1</tspan><tspan x="608" dy="19">0</tspan><tspan x="608" dy="19">F</tspan><tspan x="608" dy="19">|</tspan><tspan x="608" dy="19">+</tspan><tspan x="608" dy="19">C</tspan><tspan x="608" dy="19">|</tspan><tspan x="608" dy="19">+</tspan><tspan x="608" dy="19">E</tspan><tspan x="608" dy="19">1</tspan><tspan x="608" dy="19">#</tspan><tspan x="608" dy="19" fill="#d8ffe2">F</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.15"><animate attributeName="opacity" values="0.15;0.28;0.15" dur="5.6s" begin="-2.3s" repeatCount="indefinite"/><tspan x="635" y="-50">$</tspan><tspan x="635" dy="19">B</tspan><tspan x="635" dy="19">0</tspan><tspan x="635" dy="19">:</tspan><tspan x="635" dy="19">D</tspan><tspan x="635" dy="19">1</tspan><tspan x="635" dy="19">=</tspan><tspan x="635" dy="19">]</tspan><tspan x="635" dy="19">}</tspan><tspan x="635" dy="19">[</tspan><tspan x="635" dy="19">1</tspan><tspan x="635" dy="19">1</tspan><tspan x="635" dy="19">*</tspan><tspan x="635" dy="19">C</tspan><tspan x="635" dy="19">{</tspan><tspan x="635" dy="19">+</tspan><tspan x="635" dy="19">|</tspan><tspan x="635" dy="19">E</tspan><tspan x="635" dy="19">#</tspan><tspan x="635" dy="19">1</tspan><tspan x="635" dy="19">=</tspan><tspan x="635" dy="19">&gt;</tspan><tspan x="635" dy="19">1</tspan><tspan x="635" dy="19">\</tspan><tspan x="635" dy="19" fill="#d8ffe2">}</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.28"><animate attributeName="opacity" values="0.28;0.50;0.28" dur="3.3s" begin="-4.1s" repeatCount="indefinite"/><tspan x="662" y="-49">F</tspan><tspan x="662" dy="19">%</tspan><tspan x="662" dy="19">1</tspan><tspan x="662" dy="19">1</tspan><tspan x="662" dy="19">*</tspan><tspan x="662" dy="19">&gt;</tspan><tspan x="662" dy="19">/</tspan><tspan x="662" dy="19">%</tspan><tspan x="662" dy="19">0</tspan><tspan x="662" dy="19">0</tspan><tspan x="662" dy="19">0</tspan><tspan x="662" dy="19">0</tspan><tspan x="662" dy="19">B</tspan><tspan x="662" dy="19">1</tspan><tspan x="662" dy="19">1</tspan><tspan x="662" dy="19">]</tspan><tspan x="662" dy="19">D</tspan><tspan x="662" dy="19">*</tspan><tspan x="662" dy="19">+</tspan><tspan x="662" dy="19">]</tspan><tspan x="662" dy="19">]</tspan><tspan x="662" dy="19">}</tspan><tspan x="662" dy="19">/</tspan><tspan x="662" dy="19">1</tspan><tspan x="662" dy="19">}</tspan><tspan x="662" dy="19">D</tspan><tspan x="662" dy="19">&lt;</tspan><tspan x="662" dy="19">|</tspan><tspan x="662" dy="19" fill="#d8ffe2">C</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.26"><animate attributeName="opacity" values="0.26;0.49;0.26" dur="6.2s" begin="-2.7s" repeatCount="indefinite"/><tspan x="689" y="-25">0</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">F</tspan><tspan x="689" dy="19">\</tspan><tspan x="689" dy="19">E</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">*</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">#</tspan><tspan x="689" dy="19">|</tspan><tspan x="689" dy="19">&lt;</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">0</tspan><tspan x="689" dy="19">\</tspan><tspan x="689" dy="19">#</tspan><tspan x="689" dy="19">}</tspan><tspan x="689" dy="19">$</tspan><tspan x="689" dy="19">;</tspan><tspan x="689" dy="19">[</tspan><tspan x="689" dy="19">/</tspan><tspan x="689" dy="19">1</tspan><tspan x="689" dy="19">&gt;</tspan><tspan x="689" dy="19">]</tspan><tspan x="689" dy="19">E</tspan><tspan x="689" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.21"><animate attributeName="opacity" values="0.21;0.40;0.21" dur="4.5s" begin="-4.9s" repeatCount="indefinite"/><tspan x="716" y="-97">0</tspan><tspan x="716" dy="19">}</tspan><tspan x="716" dy="19">0</tspan><tspan x="716" dy="19">]</tspan><tspan x="716" dy="19">+</tspan><tspan x="716" dy="19">1</tspan><tspan x="716" dy="19">1</tspan><tspan x="716" dy="19">#</tspan><tspan x="716" dy="19">%</tspan><tspan x="716" dy="19">|</tspan><tspan x="716" dy="19">:</tspan><tspan x="716" dy="19">E</tspan><tspan x="716" dy="19">%</tspan><tspan x="716" dy="19">0</tspan><tspan x="716" dy="19">1</tspan><tspan x="716" dy="19">1</tspan><tspan x="716" dy="19">%</tspan><tspan x="716" dy="19">0</tspan><tspan x="716" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.05"><animate attributeName="opacity" values="0.05;0.10;0.05" dur="4.0s" begin="-2.2s" repeatCount="indefinite"/><tspan x="743" y="17">\</tspan><tspan x="743" dy="19">|</tspan><tspan x="743" dy="19">A</tspan><tspan x="743" dy="19">;</tspan><tspan x="743" dy="19">*</tspan><tspan x="743" dy="19">A</tspan><tspan x="743" dy="19">1</tspan><tspan x="743" dy="19">=</tspan><tspan x="743" dy="19">1</tspan><tspan x="743" dy="19">D</tspan><tspan x="743" dy="19">A</tspan><tspan x="743" dy="19">+</tspan><tspan x="743" dy="19">&lt;</tspan><tspan x="743" dy="19">1</tspan><tspan x="743" dy="19">&lt;</tspan><tspan x="743" dy="19">|</tspan><tspan x="743" dy="19" fill="#d8ffe2">;</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.16"><animate attributeName="opacity" values="0.16;0.30;0.16" dur="3.1s" begin="-3.0s" repeatCount="indefinite"/><tspan x="770" y="-45">F</tspan><tspan x="770" dy="19">&gt;</tspan><tspan x="770" dy="19">[</tspan><tspan x="770" dy="19">}</tspan><tspan x="770" dy="19">=</tspan><tspan x="770" dy="19">/</tspan><tspan x="770" dy="19">/</tspan><tspan x="770" dy="19">F</tspan><tspan x="770" dy="19">C</tspan><tspan x="770" dy="19">0</tspan><tspan x="770" dy="19">A</tspan><tspan x="770" dy="19">;</tspan><tspan x="770" dy="19">0</tspan><tspan x="770" dy="19">[</tspan><tspan x="770" dy="19">;</tspan><tspan x="770" dy="19">;</tspan><tspan x="770" dy="19">#</tspan><tspan x="770" dy="19">\</tspan><tspan x="770" dy="19">A</tspan><tspan x="770" dy="19">0</tspan><tspan x="770" dy="19">%</tspan><tspan x="770" dy="19">$</tspan><tspan x="770" dy="19" fill="#d8ffe2">#</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.27"><animate attributeName="opacity" values="0.27;0.50;0.27" dur="5.6s" begin="-4.2s" repeatCount="indefinite"/><tspan x="797" y="39">1</tspan><tspan x="797" dy="19">1</tspan><tspan x="797" dy="19">&lt;</tspan><tspan x="797" dy="19">[</tspan><tspan x="797" dy="19">[</tspan><tspan x="797" dy="19">%</tspan><tspan x="797" dy="19">|</tspan><tspan x="797" dy="19">1</tspan><tspan x="797" dy="19">/</tspan><tspan x="797" dy="19">1</tspan><tspan x="797" dy="19">&gt;</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">[</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">A</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">]</tspan><tspan x="797" dy="19">[</tspan><tspan x="797" dy="19">0</tspan><tspan x="797" dy="19">&lt;</tspan><tspan x="797" dy="19">%</tspan><tspan x="797" dy="19">1</tspan><tspan x="797" dy="19">[</tspan><tspan x="797" dy="19">A</tspan><tspan x="797" dy="19">B</tspan><tspan x="797" dy="19">]</tspan><tspan x="797" dy="19">/</tspan><tspan x="797" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.21"><animate attributeName="opacity" values="0.21;0.40;0.21" dur="5.0s" begin="-4.0s" repeatCount="indefinite"/><tspan x="824" y="-2">&lt;</tspan><tspan x="824" dy="19">*</tspan><tspan x="824" dy="19">B</tspan><tspan x="824" dy="19">;</tspan><tspan x="824" dy="19">%</tspan><tspan x="824" dy="19">*</tspan><tspan x="824" dy="19">$</tspan><tspan x="824" dy="19">}</tspan><tspan x="824" dy="19">|</tspan><tspan x="824" dy="19">=</tspan><tspan x="824" dy="19">F</tspan><tspan x="824" dy="19">1</tspan><tspan x="824" dy="19">1</tspan><tspan x="824" dy="19">F</tspan><tspan x="824" dy="19">/</tspan><tspan x="824" dy="19">1</tspan><tspan x="824" dy="19" fill="#d8ffe2">]</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.28"><animate attributeName="opacity" values="0.28;0.50;0.28" dur="4.8s" begin="-3.8s" repeatCount="indefinite"/><tspan x="851" y="-118">0</tspan><tspan x="851" dy="19">=</tspan><tspan x="851" dy="19">A</tspan><tspan x="851" dy="19">&lt;</tspan><tspan x="851" dy="19">#</tspan><tspan x="851" dy="19">C</tspan><tspan x="851" dy="19">$</tspan><tspan x="851" dy="19">/</tspan><tspan x="851" dy="19">C</tspan><tspan x="851" dy="19">0</tspan><tspan x="851" dy="19">}</tspan><tspan x="851" dy="19">*</tspan><tspan x="851" dy="19">:</tspan><tspan x="851" dy="19">0</tspan><tspan x="851" dy="19">$</tspan><tspan x="851" dy="19">C</tspan><tspan x="851" dy="19">0</tspan><tspan x="851" dy="19">D</tspan><tspan x="851" dy="19">]</tspan><tspan x="851" dy="19">1</tspan><tspan x="851" dy="19">0</tspan><tspan x="851" dy="19">*</tspan><tspan x="851" dy="19">1</tspan><tspan x="851" dy="19" fill="#d8ffe2">*</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.25"><animate attributeName="opacity" values="0.25;0.47;0.25" dur="5.8s" begin="-2.6s" repeatCount="indefinite"/><tspan x="878" y="24">]</tspan><tspan x="878" dy="19">%</tspan><tspan x="878" dy="19">A</tspan><tspan x="878" dy="19">+</tspan><tspan x="878" dy="19">C</tspan><tspan x="878" dy="19">0</tspan><tspan x="878" dy="19">D</tspan><tspan x="878" dy="19">{</tspan><tspan x="878" dy="19">1</tspan><tspan x="878" dy="19">;</tspan><tspan x="878" dy="19">E</tspan><tspan x="878" dy="19">/</tspan><tspan x="878" dy="19">=</tspan><tspan x="878" dy="19">%</tspan><tspan x="878" dy="19">|</tspan><tspan x="878" dy="19">}</tspan><tspan x="878" dy="19">0</tspan><tspan x="878" dy="19">B</tspan><tspan x="878" dy="19">&lt;</tspan><tspan x="878" dy="19" fill="#d8ffe2">&gt;</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.28"><animate attributeName="opacity" values="0.28;0.50;0.28" dur="5.7s" begin="-3.2s" repeatCount="indefinite"/><tspan x="905" y="-116">/</tspan><tspan x="905" dy="19">1</tspan><tspan x="905" dy="19">#</tspan><tspan x="905" dy="19">&lt;</tspan><tspan x="905" dy="19">[</tspan><tspan x="905" dy="19">#</tspan><tspan x="905" dy="19">F</tspan><tspan x="905" dy="19">/</tspan><tspan x="905" dy="19">0</tspan><tspan x="905" dy="19">}</tspan><tspan x="905" dy="19">\</tspan><tspan x="905" dy="19">+</tspan><tspan x="905" dy="19">#</tspan><tspan x="905" dy="19">0</tspan><tspan x="905" dy="19">\</tspan><tspan x="905" dy="19">;</tspan><tspan x="905" dy="19">E</tspan><tspan x="905" dy="19">\</tspan><tspan x="905" dy="19">1</tspan><tspan x="905" dy="19">1</tspan><tspan x="905" dy="19">[</tspan><tspan x="905" dy="19">[</tspan><tspan x="905" dy="19">B</tspan><tspan x="905" dy="19" fill="#d8ffe2">0</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.29"><animate attributeName="opacity" values="0.29;0.50;0.29" dur="6.3s" begin="-4.5s" repeatCount="indefinite"/><tspan x="932" y="-56">0</tspan><tspan x="932" dy="19">F</tspan><tspan x="932" dy="19">]</tspan><tspan x="932" dy="19">#</tspan><tspan x="932" dy="19">&gt;</tspan><tspan x="932" dy="19">&lt;</tspan><tspan x="932" dy="19">1</tspan><tspan x="932" dy="19">A</tspan><tspan x="932" dy="19">{</tspan><tspan x="932" dy="19">:</tspan><tspan x="932" dy="19">1</tspan><tspan x="932" dy="19">;</tspan><tspan x="932" dy="19">A</tspan><tspan x="932" dy="19">1</tspan><tspan x="932" dy="19">0</tspan><tspan x="932" dy="19">;</tspan><tspan x="932" dy="19">1</tspan><tspan x="932" dy="19" fill="#d8ffe2">F</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.19"><animate attributeName="opacity" values="0.19;0.36;0.19" dur="4.8s" begin="-0.4s" repeatCount="indefinite"/><tspan x="959" y="-72">#</tspan><tspan x="959" dy="19">1</tspan><tspan x="959" dy="19">=</tspan><tspan x="959" dy="19">#</tspan><tspan x="959" dy="19">|</tspan><tspan x="959" dy="19">{</tspan><tspan x="959" dy="19">|</tspan><tspan x="959" dy="19">$</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19">{</tspan><tspan x="959" dy="19">#</tspan><tspan x="959" dy="19">A</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19">E</tspan><tspan x="959" dy="19">;</tspan><tspan x="959" dy="19">D</tspan><tspan x="959" dy="19">%</tspan><tspan x="959" dy="19">;</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19">#</tspan><tspan x="959" dy="19">E</tspan><tspan x="959" dy="19">+</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19">]</tspan><tspan x="959" dy="19">+</tspan><tspan x="959" dy="19">|</tspan><tspan x="959" dy="19">D</tspan><tspan x="959" dy="19">%</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19">0</tspan><tspan x="959" dy="19" fill="#d8ffe2">[</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.27"><animate attributeName="opacity" values="0.27;0.50;0.27" dur="5.8s" begin="-4.9s" repeatCount="indefinite"/><tspan x="986" y="30">D</tspan><tspan x="986" dy="19">{</tspan><tspan x="986" dy="19">[</tspan><tspan x="986" dy="19">1</tspan><tspan x="986" dy="19">:</tspan><tspan x="986" dy="19">A</tspan><tspan x="986" dy="19">\</tspan><tspan x="986" dy="19">:</tspan><tspan x="986" dy="19">1</tspan><tspan x="986" dy="19">*</tspan><tspan x="986" dy="19">+</tspan><tspan x="986" dy="19">=</tspan><tspan x="986" dy="19">&gt;</tspan><tspan x="986" dy="19">=</tspan><tspan x="986" dy="19">#</tspan><tspan x="986" dy="19">{</tspan><tspan x="986" dy="19" fill="#d8ffe2">E</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.16"><animate attributeName="opacity" values="0.16;0.30;0.16" dur="5.1s" begin="-0.4s" repeatCount="indefinite"/><tspan x="1013" y="-71">A</tspan><tspan x="1013" dy="19">$</tspan><tspan x="1013" dy="19">:</tspan><tspan x="1013" dy="19">0</tspan><tspan x="1013" dy="19">1</tspan><tspan x="1013" dy="19">0</tspan><tspan x="1013" dy="19">F</tspan><tspan x="1013" dy="19">D</tspan><tspan x="1013" dy="19">E</tspan><tspan x="1013" dy="19">#</tspan><tspan x="1013" dy="19">1</tspan><tspan x="1013" dy="19">/</tspan><tspan x="1013" dy="19">E</tspan><tspan x="1013" dy="19">1</tspan><tspan x="1013" dy="19">&lt;</tspan><tspan x="1013" dy="19">:</tspan><tspan x="1013" dy="19">1</tspan><tspan x="1013" dy="19">{</tspan><tspan x="1013" dy="19">=</tspan><tspan x="1013" dy="19">:</tspan><tspan x="1013" dy="19">1</tspan><tspan x="1013" dy="19">E</tspan><tspan x="1013" dy="19">&lt;</tspan><tspan x="1013" dy="19">|</tspan><tspan x="1013" dy="19">/</tspan><tspan x="1013" dy="19">{</tspan><tspan x="1013" dy="19">}</tspan><tspan x="1013" dy="19" fill="#d8ffe2">D</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.26"><animate attributeName="opacity" values="0.26;0.49;0.26" dur="5.6s" begin="-5.0s" repeatCount="indefinite"/><tspan x="1040" y="35">=</tspan><tspan x="1040" dy="19">#</tspan><tspan x="1040" dy="19">;</tspan><tspan x="1040" dy="19">0</tspan><tspan x="1040" dy="19">#</tspan><tspan x="1040" dy="19">%</tspan><tspan x="1040" dy="19">1</tspan><tspan x="1040" dy="19">|</tspan><tspan x="1040" dy="19">C</tspan><tspan x="1040" dy="19">C</tspan><tspan x="1040" dy="19">&lt;</tspan><tspan x="1040" dy="19">/</tspan><tspan x="1040" dy="19">\</tspan><tspan x="1040" dy="19">F</tspan><tspan x="1040" dy="19">1</tspan><tspan x="1040" dy="19">D</tspan><tspan x="1040" dy="19">1</tspan><tspan x="1040" dy="19">+</tspan><tspan x="1040" dy="19">]</tspan><tspan x="1040" dy="19">}</tspan><tspan x="1040" dy="19" fill="#d8ffe2">|</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.15"><animate attributeName="opacity" values="0.15;0.28;0.15" dur="3.6s" begin="-3.1s" repeatCount="indefinite"/><tspan x="1067" y="-115">]</tspan><tspan x="1067" dy="19">B</tspan><tspan x="1067" dy="19">E</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">#</tspan><tspan x="1067" dy="19">B</tspan><tspan x="1067" dy="19">*</tspan><tspan x="1067" dy="19">F</tspan><tspan x="1067" dy="19">1</tspan><tspan x="1067" dy="19">F</tspan><tspan x="1067" dy="19">|</tspan><tspan x="1067" dy="19">F</tspan><tspan x="1067" dy="19">#</tspan><tspan x="1067" dy="19">B</tspan><tspan x="1067" dy="19">]</tspan><tspan x="1067" dy="19">|</tspan><tspan x="1067" dy="19">#</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">$</tspan><tspan x="1067" dy="19">1</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">+</tspan><tspan x="1067" dy="19">:</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">0</tspan><tspan x="1067" dy="19">*</tspan><tspan x="1067" dy="19">E</tspan><tspan x="1067" dy="19">[</tspan><tspan x="1067" dy="19" fill="#d8ffe2">+</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.21"><animate attributeName="opacity" values="0.21;0.40;0.21" dur="3.4s" begin="-4.6s" repeatCount="indefinite"/><tspan x="1094" y="-75">*</tspan><tspan x="1094" dy="19">=</tspan><tspan x="1094" dy="19">=</tspan><tspan x="1094" dy="19">1</tspan><tspan x="1094" dy="19">1</tspan><tspan x="1094" dy="19">D</tspan><tspan x="1094" dy="19">E</tspan><tspan x="1094" dy="19">/</tspan><tspan x="1094" dy="19">0</tspan><tspan x="1094" dy="19">&gt;</tspan><tspan x="1094" dy="19">&lt;</tspan><tspan x="1094" dy="19">}</tspan><tspan x="1094" dy="19">*</tspan><tspan x="1094" dy="19">0</tspan><tspan x="1094" dy="19">*</tspan><tspan x="1094" dy="19">{</tspan><tspan x="1094" dy="19">%</tspan><tspan x="1094" dy="19">0</tspan><tspan x="1094" dy="19">0</tspan><tspan x="1094" dy="19">1</tspan><tspan x="1094" dy="19">B</tspan><tspan x="1094" dy="19">C</tspan><tspan x="1094" dy="19">;</tspan><tspan x="1094" dy="19">;</tspan><tspan x="1094" dy="19">$</tspan><tspan x="1094" dy="19">C</tspan><tspan x="1094" dy="19">%</tspan><tspan x="1094" dy="19">]</tspan><tspan x="1094" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.2"><animate attributeName="opacity" values="0.2;0.38;0.2" dur="3.6s" begin="-1.0s" repeatCount="indefinite"/><tspan x="1121" y="-22">&lt;</tspan><tspan x="1121" dy="19">{</tspan><tspan x="1121" dy="19">E</tspan><tspan x="1121" dy="19">;</tspan><tspan x="1121" dy="19">:</tspan><tspan x="1121" dy="19">;</tspan><tspan x="1121" dy="19">&lt;</tspan><tspan x="1121" dy="19">E</tspan><tspan x="1121" dy="19">1</tspan><tspan x="1121" dy="19">A</tspan><tspan x="1121" dy="19">}</tspan><tspan x="1121" dy="19">+</tspan><tspan x="1121" dy="19">}</tspan><tspan x="1121" dy="19">&gt;</tspan><tspan x="1121" dy="19">C</tspan><tspan x="1121" dy="19">}</tspan><tspan x="1121" dy="19">1</tspan><tspan x="1121" dy="19">$</tspan><tspan x="1121" dy="19">1</tspan><tspan x="1121" dy="19">/</tspan><tspan x="1121" dy="19">/</tspan><tspan x="1121" dy="19">;</tspan><tspan x="1121" dy="19">&lt;</tspan><tspan x="1121" dy="19">&lt;</tspan><tspan x="1121" dy="19">=</tspan><tspan x="1121" dy="19">0</tspan><tspan x="1121" dy="19">0</tspan><tspan x="1121" dy="19">#</tspan><tspan x="1121" dy="19">&lt;</tspan><tspan x="1121" dy="19">&lt;</tspan><tspan x="1121" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.29"><animate attributeName="opacity" values="0.29;0.50;0.29" dur="3.2s" begin="-0.4s" repeatCount="indefinite"/><tspan x="1148" y="-11">:</tspan><tspan x="1148" dy="19">0</tspan><tspan x="1148" dy="19">{</tspan><tspan x="1148" dy="19">F</tspan><tspan x="1148" dy="19">;</tspan><tspan x="1148" dy="19">&gt;</tspan><tspan x="1148" dy="19">A</tspan><tspan x="1148" dy="19">0</tspan><tspan x="1148" dy="19">B</tspan><tspan x="1148" dy="19">1</tspan><tspan x="1148" dy="19">1</tspan><tspan x="1148" dy="19">1</tspan><tspan x="1148" dy="19">[</tspan><tspan x="1148" dy="19">]</tspan><tspan x="1148" dy="19">\</tspan><tspan x="1148" dy="19">*</tspan><tspan x="1148" dy="19">=</tspan><tspan x="1148" dy="19">1</tspan><tspan x="1148" dy="19" fill="#d8ffe2">{</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00c933" opacity="0.25"><animate attributeName="opacity" values="0.25;0.47;0.25" dur="4.0s" begin="-3.8s" repeatCount="indefinite"/><tspan x="1175" y="-78">B</tspan><tspan x="1175" dy="19">;</tspan><tspan x="1175" dy="19">/</tspan><tspan x="1175" dy="19">1</tspan><tspan x="1175" dy="19">E</tspan><tspan x="1175" dy="19">1</tspan><tspan x="1175" dy="19">$</tspan><tspan x="1175" dy="19">B</tspan><tspan x="1175" dy="19">&gt;</tspan><tspan x="1175" dy="19">:</tspan><tspan x="1175" dy="19">&gt;</tspan><tspan x="1175" dy="19">B</tspan><tspan x="1175" dy="19">E</tspan><tspan x="1175" dy="19">D</tspan><tspan x="1175" dy="19">A</tspan><tspan x="1175" dy="19">[</tspan><tspan x="1175" dy="19">;</tspan><tspan x="1175" dy="19">B</tspan><tspan x="1175" dy="19" fill="#d8ffe2">|</tspan></text>
+<text font-family="monospace" font-size="16" fill="#008f24" opacity="0.14"><animate attributeName="opacity" values="0.14;0.27;0.14" dur="4.6s" begin="-4.8s" repeatCount="indefinite"/><tspan x="1202" y="34">$</tspan><tspan x="1202" dy="19">A</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">E</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">#</tspan><tspan x="1202" dy="19">&lt;</tspan><tspan x="1202" dy="19">|</tspan><tspan x="1202" dy="19">#</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">*</tspan><tspan x="1202" dy="19">:</tspan><tspan x="1202" dy="19">A</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">]</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">1</tspan><tspan x="1202" dy="19">]</tspan><tspan x="1202" dy="19">\</tspan><tspan x="1202" dy="19">1</tspan><tspan x="1202" dy="19">1</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">*</tspan><tspan x="1202" dy="19">0</tspan><tspan x="1202" dy="19">1</tspan><tspan x="1202" dy="19">/</tspan><tspan x="1202" dy="19" fill="#d8ffe2">1</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00ff41" opacity="0.25"><animate attributeName="opacity" values="0.25;0.47;0.25" dur="5.7s" begin="-2.1s" repeatCount="indefinite"/><tspan x="1229" y="-7">]</tspan><tspan x="1229" dy="19">E</tspan><tspan x="1229" dy="19">F</tspan><tspan x="1229" dy="19">D</tspan><tspan x="1229" dy="19">0</tspan><tspan x="1229" dy="19">1</tspan><tspan x="1229" dy="19">*</tspan><tspan x="1229" dy="19">:</tspan><tspan x="1229" dy="19">/</tspan><tspan x="1229" dy="19">1</tspan><tspan x="1229" dy="19">|</tspan><tspan x="1229" dy="19">1</tspan><tspan x="1229" dy="19">C</tspan><tspan x="1229" dy="19">{</tspan><tspan x="1229" dy="19">B</tspan><tspan x="1229" dy="19">C</tspan><tspan x="1229" dy="19">&lt;</tspan><tspan x="1229" dy="19">B</tspan><tspan x="1229" dy="19">0</tspan><tspan x="1229" dy="19">%</tspan><tspan x="1229" dy="19">1</tspan><tspan x="1229" dy="19">B</tspan><tspan x="1229" dy="19">*</tspan><tspan x="1229" dy="19" fill="#d8ffe2">#</tspan></text>
+<text font-family="monospace" font-size="16" fill="#00e639" opacity="0.17"><animate attributeName="opacity" values="0.17;0.32;0.17" dur="5.6s" begin="-3.2s" repeatCount="indefinite"/><tspan x="1256" y="-107">D</tspan><tspan x="1256" dy="19">}</tspan><tspan x="1256" dy="19">0</tspan><tspan x="1256" dy="19">1</tspan><tspan x="1256" dy="19">E</tspan><tspan x="1256" dy="19">B</tspan><tspan x="1256" dy="19">E</tspan><tspan x="1256" dy="19">:</tspan><tspan x="1256" dy="19">0</tspan><tspan x="1256" dy="19">1</tspan><tspan x="1256" dy="19">#</tspan><tspan x="1256" dy="19">]</tspan><tspan x="1256" dy="19">=</tspan><tspan x="1256" dy="19">1</tspan><tspan x="1256" dy="19">&lt;</tspan><tspan x="1256" dy="19">D</tspan><tspan x="1256" dy="19" fill="#d8ffe2">1</tspan></text></g>
+  <rect width="1280" height="480" fill="url(#fadePanel)"/>
 
-    <!-- diagonal light seams -->
-    <path d="M-80 480 L520 -40" stroke="#8b5cf6" stroke-opacity="0.10" stroke-width="70"/>
-    <path d="M650 520 L1240 -60" stroke="#22d3ee" stroke-opacity="0.055" stroke-width="90"/>
-    <path d="M0 438 H1280" stroke="#ffffff" stroke-opacity="0.045"/>
+  <!-- frame + corner brackets -->
+  <rect x="14" y="14" width="1252" height="452" fill="none" stroke="#005c18" stroke-width="1.5"/>
+  <g stroke="#00ff41" stroke-width="4" fill="none" stroke-linecap="square">
+    <path d="M14 58 L14 14 L58 14"/><path d="M1222 14 L1266 14 L1266 58"/>
+    <path d="M1266 422 L1266 466 L1222 466"/><path d="M58 466 L14 466 L14 422"/>
+  </g>
+  <text x="34" y="42" font-family="monospace" font-size="13" fill="#00c933" letter-spacing="3">SYS://MIRZACYBERHUB</text>
+  <text x="1246" y="42" text-anchor="end" font-family="monospace" font-size="13" fill="#00c933" letter-spacing="3">ROOT@TERMINAL:~#</text>
 
-    <!-- circuit traces, left -->
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M72 438 H250 L282 406 H430" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="1.5"/>
-      <path d="M72 452 H190 L218 424 H360" stroke="#8b5cf6" stroke-opacity="0.30" stroke-width="1.5"/>
-      <circle cx="430" cy="406" r="4" fill="#22d3ee" stroke="none"/>
-      <circle cx="360" cy="424" r="4" fill="#a78bfa" stroke="none"/>
-      <circle cx="72" cy="438" r="3.5" fill="#22d3ee" stroke="none"/>
-    </g>
-
-    <!-- top status bar -->
-    <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace">
-      <circle cx="72" cy="46" r="5" fill="#fb7185"/>
-      <circle cx="92" cy="46" r="5" fill="#fbbf24"/>
-      <circle cx="112" cy="46" r="5" fill="#34d399"/>
-      <text x="136" y="51" font-size="12" letter-spacing="2.4" fill="#94a3b8">MIRZA_CYBER_HUB</text>
-      <circle cx="1158" cy="46" r="4" fill="#22d3ee" filter="url(#glow)"/>
-      <text x="1172" y="51" font-size="12" letter-spacing="2.2" fill="#a5f3fc">ONLINE</text>
-    </g>
-
-    <!-- left copy -->
-    <g font-family="Inter,'Segoe UI',Arial,Helvetica,sans-serif">
-      <rect x="72" y="82" width="42" height="3" rx="1.5" fill="url(#accent)"/>
-      <text x="128" y="93" font-size="13" font-weight="700" letter-spacing="4.2" fill="#c4b5fd">CYBERSECURITY  ·  LINUX  ·  AI AGENTS</text>
-
-      <text x="70" y="163" font-size="68" font-weight="900" letter-spacing="1.5" fill="#f8fafc">USMAN <tspan fill="url(#accent)">MIRZA</tspan></text>
-
-      <text x="73" y="207" font-size="29" font-weight="800" letter-spacing="0.4" fill="#e2e8f0">GRIM <tspan font-weight="500" fill="#94a3b8">— Voice OS Agent</tspan></text>
-
-      <text x="73" y="244" font-size="17.5" fill="#aeb9cc">Building autonomous control for Linux — voice-first,</text>
-      <text x="73" y="272" font-size="17.5" fill="#aeb9cc">semantic, fast, and engineered to be verified.</text>
-
-      <!-- pills -->
-      <g font-size="13.5" font-weight="700" letter-spacing="0.4">
-        <g>
-          <rect x="72" y="302" width="104" height="36" rx="18" fill="url(#glass)" stroke="#8b5cf6" stroke-opacity="0.55"/>
-          <circle cx="92" cy="320" r="4" fill="#a78bfa"/><text x="105" y="325" fill="#e9d5ff">Python</text>
-        </g>
-        <g>
-          <rect x="188" y="302" width="92" height="36" rx="18" fill="url(#glass)" stroke="#ec4899" stroke-opacity="0.45"/>
-          <circle cx="208" cy="320" r="4" fill="#f472b6"/><text x="221" y="325" fill="#fbcfe8">Rust</text>
-        </g>
-        <g>
-          <rect x="292" y="302" width="132" height="36" rx="18" fill="url(#glass)" stroke="#22d3ee" stroke-opacity="0.50"/>
-          <circle cx="312" cy="320" r="4" fill="#22d3ee"/><text x="325" y="325" fill="#cffafe">Zorin · X11</text>
-        </g>
-        <g>
-          <rect x="436" y="302" width="128" height="36" rx="18" fill="url(#glass)" stroke="#818cf8" stroke-opacity="0.50"/>
-          <circle cx="456" cy="320" r="4" fill="#818cf8"/><text x="469" y="325" fill="#e0e7ff">Pentesting</text>
-        </g>
-        <g>
-          <rect x="576" y="302" width="126" height="36" rx="18" fill="url(#glass)" stroke="#34d399" stroke-opacity="0.42"/>
-          <circle cx="596" cy="320" r="4" fill="#34d399"/><text x="609" y="325" fill="#d1fae5">AI Agents</text>
-        </g>
-      </g>
-
-      <!-- terminal line -->
-      <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="14.5">
-        <rect x="72" y="366" width="620" height="42" rx="12" fill="#020617" fill-opacity="0.58" stroke="#ffffff" stroke-opacity="0.10"/>
-        <text x="92" y="393" fill="#22d3ee">$</text>
-        <text x="114" y="393" fill="#e2e8f0">grim --listen --autonomous</text>
-        <text x="382" y="393" fill="#64748b">▸</text>
-        <text x="404" y="393" fill="#a78bfa">speak. it acts.</text>
-        <rect x="558" y="378" width="9" height="18" rx="2" fill="#22d3ee" opacity="0.9"/>
-      </g>
-    </g>
-
-    <!-- right emblem -->
-    <g filter="url(#softShadow)">
-      <circle cx="995" cy="242" r="178" fill="#0f1026" fill-opacity="0.52" stroke="#ffffff" stroke-opacity="0.08"/>
-      <circle cx="995" cy="242" r="164" fill="none" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="3 10"/>
-      <circle cx="995" cy="242" r="146" fill="none" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="1"/>
-      <path d="M995 66 A176 176 0 0 1 1148 160" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
-      <path d="M842 330 A176 176 0 0 0 995 418" fill="none" stroke="#a855f7" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
-
-      <!-- HUD ticks -->
-      <g stroke="#a5f3fc" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round">
-        <path d="M995 58v14M995 412v14M811 242h14M1165 242h14"/>
-        <path d="M865 112l10 10M1115 362l10 10M1125 112l-10 10M875 362l-10 10" stroke="#c4b5fd"/>
-      </g>
-
-      <!-- orbit nodes -->
-      <g font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">
-        <circle cx="995" cy="66" r="5" fill="#22d3ee" filter="url(#glow)"/>
-        <circle cx="1171" cy="242" r="5" fill="#e879f9" filter="url(#glow)"/>
-        <circle cx="819" cy="242" r="5" fill="#a78bfa" filter="url(#glow)"/>
-        <text x="1012" y="70" fill="#a5f3fc">VOICE</text>
-        <text x="1128" y="222" fill="#f5d0fe">OS</text>
-        <text x="786" y="222" fill="#ddd6fe">AI</text>
-      </g>
-
-      <!-- horns / crown arcs -->
-      <path d="M900 150 C852 118 842 76 862 42 C884 84 914 104 946 112" fill="none" stroke="url(#accentV)" stroke-width="7" stroke-linecap="round" opacity="0.92" filter="url(#glow)"/>
-      <path d="M1090 150 C1138 118 1148 76 1128 42 C1106 84 1076 104 1044 112" fill="none" stroke="url(#accentV)" stroke-width="7" stroke-linecap="round" opacity="0.92" filter="url(#glow)"/>
-
-      <!-- skull -->
-      <path d="M995 104
-               C928 104 882 148 882 216
-               C882 260 899 291 923 308
-               L923 356 C923 374 935 384 953 384
-               L1037 384 C1055 384 1067 374 1067 356
-               L1067 308 C1091 291 1108 260 1108 216
-               C1108 148 1062 104 995 104 Z"
-            fill="url(#skull)" stroke="url(#accent)" stroke-width="2.4"/>
-      <path d="M995 118 C940 118 900 156 900 214 C900 252 914 278 934 294"
-            fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="10" stroke-linecap="round"/>
-
-      <!-- forehead circuit -->
-      <g fill="none" stroke="#22d3ee" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round">
-        <path d="M995 132v28M995 160l-34 22M995 160l34 22"/>
-        <circle cx="995" cy="132" r="4" fill="#22d3ee" stroke="none" filter="url(#glow)"/>
-        <circle cx="961" cy="182" r="3.5" fill="#a78bfa" stroke="none"/>
-        <circle cx="1029" cy="182" r="3.5" fill="#e879f9" stroke="none"/>
-      </g>
-      <path d="M995 146l11 14-11 14-11-14Z" fill="#0b1026" stroke="url(#accent)" stroke-width="1.8"/>
-
-      <!-- eyes -->
-      <g filter="url(#glow)">
-        <ellipse cx="949" cy="238" rx="30" ry="37" transform="rotate(-11 949 238)" fill="#020617" stroke="#22d3ee" stroke-opacity="0.75" stroke-width="1.6"/>
-        <ellipse cx="1041" cy="238" rx="30" ry="37" transform="rotate(11 1041 238)" fill="#020617" stroke="#e879f9" stroke-opacity="0.75" stroke-width="1.6"/>
-        <circle cx="949" cy="242" r="11" fill="#22d3ee"/>
-        <circle cx="1041" cy="242" r="11" fill="#e879f9"/>
-        <circle cx="945" cy="237" r="3.5" fill="#ffffff"/>
-        <circle cx="1037" cy="237" r="3.5" fill="#ffffff"/>
-      </g>
-
-      <!-- nose + cheek cracks -->
-      <path d="M995 268 L974 312 H1016 Z" fill="#020617" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.6" stroke-linejoin="round"/>
-      <path d="M916 272l22 14-14 12 18 10" fill="none" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M1074 272l-22 14 14 12-18 10" fill="none" stroke="#f0abfc" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-      <!-- teeth -->
-      <g stroke="#cbd5e1" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round">
-        <path d="M940 342h110"/>
-        <path d="M952 330v42M974 330v48M995 330v50M1016 330v48M1038 330v42"/>
-      </g>
-      <path d="M923 330h144" stroke="url(#accent)" stroke-opacity="0.65" stroke-width="2"/>
-    </g>
-
-    <!-- particles -->
-    <g fill="#e0f2fe">
-      <circle cx="760" cy="92" r="2.2" opacity="0.8"/><circle cx="724" cy="176" r="1.7" opacity="0.55"/>
-      <circle cx="772" cy="356" r="2" opacity="0.65"/><circle cx="1188" cy="392" r="2.2" opacity="0.7"/>
-      <circle cx="646" cy="66" r="1.8" opacity="0.5"/><circle cx="1206" cy="150" r="1.6" opacity="0.6"/>
-      <circle cx="828" cy="420" r="1.8" opacity="0.55"/><circle cx="1160" cy="438" r="1.6" opacity="0.5"/>
+  <!-- skull emblem -->
+  <circle cx="252" cy="242" r="178" fill="url(#skullGlow)"/>
+  <g>
+    <circle cx="252" cy="242" r="166" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 14" opacity="0.75">
+      <animateTransform attributeName="transform" type="rotate" from="0 252 242" to="360 252 242" dur="70s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="252" cy="242" r="148" fill="#000000" fill-opacity="0.55" stroke="#005c18" stroke-width="2"/>
+    <circle cx="252" cy="242" r="148" fill="none" stroke="#00ff41" stroke-width="1.5" stroke-dasharray="90 840" stroke-linecap="round" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="360 252 242" to="0 252 242" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="#00ff41">
+      <circle cx="252" cy="76" r="4"/><circle cx="252" cy="408" r="4"/>
+      <circle cx="86" cy="242" r="4"/><circle cx="418" cy="242" r="4"/>
     </g>
   </g>
+  
+  <g transform="translate(252 238) scale(1.28) translate(-100 -96)" filter="url(#glow)">
+    <path d="M100 4 C57 4 28 33 28 78 C28 102 38 119 51 131 L57 164 Q59 181 74 181 L126 181 Q141 181 143 164 L149 131 C162 119 172 102 172 78 C172 33 143 4 100 4 Z"
+          fill="#00ff41" stroke="#d8ffe2" stroke-width="2.5"/>
+    <!-- forehead circuit crack -->
+    <polyline points="100,14 92,34 104,44 96,58" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" opacity="0.85"/>
+    <circle cx="100" cy="14" r="4" fill="#000000"/>
+    <!-- eye sockets -->
+    <path d="M47 76 L90 68 L94 102 L72 119 L50 107 Z" fill="#000000"/>
+    <path d="M153 76 L110 68 L106 102 L128 119 L150 107 Z" fill="#000000"/>
+    <circle cx="71" cy="95" r="5.5" fill="#00ff41"/>
+    <circle cx="129" cy="95" r="5.5" fill="#00ff41"/>
+    <!-- nose -->
+    <path d="M100 106 L86 134 L114 134 Z" fill="#000000"/>
+    <!-- cheek cuts -->
+    <path d="M42 118 L62 128" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+    <path d="M158 118 L138 128" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+    <!-- teeth -->
+    <line x1="63" y1="149" x2="137" y2="149" stroke="#000000" stroke-width="5"/>
+    <g stroke="#000000" stroke-width="5" stroke-linecap="round">
+      <line x1="74" y1="151" x2="74" y2="177"/><line x1="87" y1="151" x2="87" y2="179"/>
+      <line x1="100" y1="151" x2="100" y2="179"/><line x1="113" y1="151" x2="113" y2="179"/>
+      <line x1="126" y1="151" x2="126" y2="177"/>
+    </g>
+  </g>
+  <text x="252" y="392" text-anchor="middle" font-family="monospace" font-size="17" font-weight="bold" fill="#d8ffe2" letter-spacing="6">&lt;/&gt; MCH</text>
 
-  <rect x="1" y="1" width="1278" height="478" rx="28" fill="none" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="2"/>
-  <rect x="10" y="10" width="1260" height="460" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+  <!-- title block -->
+  <text x="472" y="132" font-family="monospace" font-size="20" fill="#00ff41">&gt; whoami<tspan fill="#d8ffe2">_</tspan>
+    <animate attributeName="opacity" values="1;1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </text>
+  <text x="468" y="212" font-family="monospace" font-size="82" font-weight="bold" letter-spacing="1" fill="url(#titleGrad)" filter="url(#softGlow)">MIRZA<tspan dx="-18"> CYBERHUB</tspan></text>
+
+  <g>
+    <rect x="472" y="238" width="726" height="3" fill="url(#lineGrad)"/>
+    <path d="M472 239.5 l10 -8 l10 8 l-10 8 Z" fill="#00ff41"/>
+  </g>
+  <text x="472" y="292" font-family="monospace" font-size="35" font-weight="bold" letter-spacing="7" fill="#00ff41" filter="url(#softGlow)">ENGINEER THE IMPOSSIBLE</text>
+  <text x="472" y="334" font-family="monospace" font-size="16.5" fill="#d8ffe2" opacity="0.94">Offensive Security Researcher | Linux Systems Engineer | AI Agent Architect</text>
+
+  <!-- status pills -->
+  <g font-family="monospace" font-size="14" letter-spacing="2">
+    <g><rect x="472" y="360" width="196" height="36" rx="6" fill="#001a07" stroke="#005c18"/><circle cx="492" cy="378" r="5" fill="#00ff41"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle><text x="508" y="383" fill="#d8ffe2">SYSTEM ONLINE</text></g>
+    <g><rect x="684" y="360" width="188" height="36" rx="6" fill="#001a07" stroke="#005c18"/><text x="704" y="383" fill="#00ff41">$</text><text x="726" y="383" fill="#d8ffe2">ROOT ACCESS</text></g>
+    <g><rect x="888" y="360" width="252" height="36" rx="6" fill="#001a07" stroke="#005c18"/><text x="908" y="383" fill="#00ff41">#</text><text x="930" y="383" fill="#d8ffe2">BREAK. BUILD. SECURE.</text></g>
+  </g>
+
+  <text x="34" y="448" font-family="monospace" font-size="13" fill="#00c933" letter-spacing="2">[ 01001101 01000011 01001000 ]</text>
+  <text x="1246" y="448" text-anchor="end" font-family="monospace" font-size="13" fill="#00c933" letter-spacing="2">EST. IN THE TERMINAL_</text>
+  <rect width="1280" height="480" fill="url(#scan)" pointer-events="none"/>
 </svg>
